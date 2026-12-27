@@ -35,7 +35,10 @@ if (WIN32)
                     DESCRIPTION "Demonstrates and showcases full_screen_exclusive related functionalities."
                     SHADER_FILES_GLSL
                     "triangle/glsl/triangle.vert"
-                    "triangle/glsl/triangle.frag")
+                    "triangle/glsl/triangle.frag"
+                    SHADER_FILES_SLANG
+                    "triangle/slang/triangle.vert.slang"
+                    "triangle/slang/triangle.frag.slang")
         endif ()
     endif ()
 endif ()
